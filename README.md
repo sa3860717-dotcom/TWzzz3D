@@ -1,26 +1,85 @@
-# TWzzz3D ｜ Project Zomboid 單人整合包
+# TWzzz3D ｜ 從安裝到進入 3D 世界
 
-[下載](#下載) · [檔案位置](#檔案位置) · [沙盒比較](#沙盒比較) · [百科](#百科) · [補丁](#補丁)
+Windows · Steam · 單人整合包　｜　核對版本 B42.23、Viewpoint 0.1.7.2、OldPoint 0.6.183
+
+[下載](#下載) · [安裝](#安裝) · [第一次開遊戲](#第一次開遊戲) · [按鍵](#按鍵) · [和朋友玩](#和朋友玩) · [沙盒比較](#沙盒比較) · [百科](#百科) · [補丁](#補丁)
 
 ## 下載
 
-[Steam 模組合集](https://steamcommunity.com/sharedfiles/filedetails?id=3867330415)　·　[兩份清單＋兩種沙盒＋三個補丁](docs/downloads/TWzzz3D-SP.zip)　·　[只下載預設](docs/downloads/Presets.zip)
+**第一次安裝只要做下面兩件事。**
 
-點 ZIP 後選 **Download raw file**。第三方模組由 Steam 下載。
+1. 開啟 [Steam 模組合集](https://steamcommunity.com/sharedfiles/filedetails?id=3867330415)，按「訂閱全部」，等 Steam 下載完成。保留訂閱，之後靠 Steam 更新。
+2. **[第一次安裝下載這包 ↓](docs/downloads/TWzzz3D-SP.zip)**　點進去按 **Download raw file**（右上角向下箭頭），再右鍵 ZIP 選「解壓縮全部」。
 
-## 檔案位置
+大包已含模組清單、載入順序、兩種世界設定和三個本機補丁。**不用再下載小包。**
 
-下載包已排好資料夾，解壓後把裡面的資料夾放進 `%USERPROFILE%\Zomboid\`。
+<details><summary>已裝齊最新版繁中、BurnDrop、BathWater，只想更新清單和世界設定？</summary>
 
-| 內容 | 放置位置 |
+[只更新清單和沙盒 ↓](docs/downloads/Presets.zip)　只有 Lua 和 Sandbox Presets 兩個資料夾。要取得新版浴鹽、稻草人或中文提示，請用上方大包。
+
+</details>
+
+## 安裝
+
+### ① 把資料夾放對地方
+
+按 **Win + R**，貼上 `%USERPROFILE%\Zomboid`，按 Enter。如果找不到，先從 Steam 開到遊戲主選單一次再退出。
+
+將解壓後的 **Lua、Sandbox Presets、mods** 三個資料夾一起複製進去，與原資料夾合併。看到以下位置就對了。
+
+| 放好後的位置 | 用途 |
 | --- | --- |
-| [模組清單](Lua/pz_modlist_settings.cfg) | `Zomboid\Lua\pz_modlist_settings.cfg` |
-| [兩個沙盒](Sandbox%20Presets) | `Zomboid\Sandbox Presets\` |
+| `Zomboid\Lua\pz_modlist_settings.cfg` | 兩份模組清單和排序 |
+| `Zomboid\Sandbox Presets\` | 滅絕、啟示錄兩個世界設定檔 |
+| `Zomboid\mods\TWzzz3D_BathWater\` 等三個資料夾 | 浴缸水與稻草人、燒毀物落地、繁中補譯 |
 
-兩份清單可共存，已包含載入順序。**188** 含弓弩與視角支援，**186** 無弓弩。獨立排序檔另存於 [188](orders/188/default.txt) 和 [186](orders/186/default.txt)，一般使用不必替換 default.txt。
+> 覆蓋同名檔會取代自己的清單和收藏，需要保留時請自行備份。不要放成 `mods\mods`。
 
-> [!WARNING]
-> 覆蓋同名檔案會取代原有內容，包含自訂模組清單與收藏。需要保留時請自行備份，或只將兩行清單加入原檔。
+### ② 安裝 ZombieBuddy 啟動工具
+
+1. 到 [作者的 Windows 安裝頁](https://github.com/zed-0xff/ZombieBuddy/releases/tag/windows_installer)，展開 **Assets**，下載並執行 **ZombieBuddyInstaller.exe**。
+2. 選 **Install or update ZombieBuddy**。若有啟動模式選項，選 **Both**。若要求關閉 Steam，依提示操作。
+3. Steam 收藏庫右鍵 **Project Zomboid → 內容 → 一般 → 啟動選項**。若安裝程式已設定，無須重複輸入。使用原生啟動模式時核對下列內容。
+
+```text
+-agentlib:zbNative --
+```
+
+## 第一次開遊戲
+
+1. **主選單 → 模組**，從清單選 **TWzzz3D-SP-188-含弓弩** 或 **TWzzz3D-SP-186-無弓弩**，套用後等遊戲重新載入。兩份可一起放，玩時選一份。
+2. 遇到 **ZombieBuddy** 授權，核對來源，只對信任的項目勾 **Allow**。**Trust author** 留空，勾 **Save decisions to disk**，按 **OK**。如有其他提示，出現時依序處理。
+3. 若 Viewpoint 顯示橘色 **SWITCH IT AND CLOSE THE GAME**，按下後遊戲會關閉。從 Steam 重開，依提示完成設定。
+4. **單人 → 自訂沙盒**，先選「啟示錄 SP」熟悉操作。想挑戰高密度殭屍選「滅絕 SP」。[查看差異](#沙盒比較)
+5. 進世界後按 **O** 看立體場景，再按 **Home** 試旋轉俯視。按 **Delete** 檢查附加元件，若要浴鹽水色與稻草人，核對並啟用 **TWzzz3D Bath Salts and Scarecrow**。依提示重開。
+
+**缺少 3D 畫面？** 清單已排好順序，先看這四項有沒有下載和啟用。
+
+[ZombieBuddy](https://steamcommunity.com/workshop/filedetails/?id=3619862853) → [Viewpoint](https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528) → [6336 物件模型包](https://steamcommunity.com/sharedfiles/filedetails/?id=3810302175) → [OldPoint](https://steamcommunity.com/sharedfiles/filedetails/?id=3815999052)
+
+<details><summary>進階選項 · 遊戲需要更多記憶體時再看</summary>
+
+退出遊戲，Steam 右鍵遊戲 → 管理 → 瀏覽本機檔案。用記事本開啟 `ProjectZomboid64.json`，搜尋 `-Xmx`。若原為 `-Xmx3072m`，可試 `-Xmx4096m`（4 GB）。電腦記憶體充足可試 `-Xmx8192m`（8 GB）。只改原本那一項，已設定就不用加第二行。
+
+</details>
+
+## 按鍵
+
+| 按鍵 | 功能 |
+| --- | --- |
+| O | 原版與 3D 視角切換 |
+| Shift + O | 第一／第三人稱切換。若跳出裝填器，先改掉裝填器的 O 鍵 |
+| Home | 進出 OldPoint 俯視 |
+| 滑鼠中鍵拖曳／滾輪 | 俯視旋轉／縮放 |
+| Delete | Viewpoint 設定與附加元件 |
+
+## 和朋友玩
+
+這份清單以單人測試。連線前向房主確認**遊戲版本、模組版本、伺服器位址、連接埠和密碼**。先完成上面的單人測試，再從主選單選「加入」，填入房主提供的資料，依遊戲提示同步伺服器模組。多人世界由房主設定，加入者不用另開沙盒。
+
+遇到問題請提供錯誤截圖、發生時間及當次的 `%USERPROFILE%\Zomboid\console.txt`，分享前遮掉個人資料。
+
+
 
 ## 沙盒比較
 
@@ -40,6 +99,10 @@
 
 ## 百科
 
+[下載離線說明書](docs/downloads/Guide.zip)　解壓後開啟 **index.html**。可搜尋全部模組、槍械弓弩、生存與建設。
+
+<details><summary>各下載檔包含什麼？</summary>
+
 | 檔名 | 內容 |
 | --- | --- |
 | TWzzz3D-SP.zip | 兩份清單、兩個沙盒、以下三個補丁。工坊模組仍需訂閱 |
@@ -50,7 +113,7 @@
 | Guide.zip | 離線首頁、全模組指引、兩本百科及上面五包。解壓開啟 index.html |
 
 
-[離線網站 ZIP](docs/downloads/Guide.zip)　解壓後開啟 **index.html**，可查槍械、弓弩、水電、農業、地下室、監控與房車。
+</details>
 
 ## 補丁
 
@@ -58,7 +121,7 @@
 | --- | --- |
 | [繁體中文](docs/downloads/TraditionalChinese.zip) | 補充模組選單、物品與配方翻譯 |
 | [BurnDrop](docs/downloads/BurnDrop.zip) | 修正桌面燒毀後物品浮空 |
-| [BathWater](docs/downloads/BathWater.zip) | 在 Viewpoint 顯示浴缸水位與清濁，測試版 |
+| [BathWater](docs/downloads/BathWater.zip) | 浴缸水位與清濁，附六色浴鹽及稻草人 3D 測試元件 |
 
 [回到下載](#下載)
 
