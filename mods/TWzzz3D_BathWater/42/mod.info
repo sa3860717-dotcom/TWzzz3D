@@ -1,0 +1,5 @@
+name=TWzzz3D - Bath Water (Viewpoint)
+id=TWzzz3D_BathWater
+require=\Viewpoint,\TakeABathAndShowerNew
+versionMin=42.23
+description=浴缸水面測試版。沿用洗澡模組的四段水位及清水、汙水狀態。

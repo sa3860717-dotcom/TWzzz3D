@@ -1,15 +1,54 @@
-# TWzzz3D 單人預設
+# TWzzz3D ｜ Project Zomboid 單人整合包
 
-先訂閱 [Steam 合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3867330415)，另裝繁中、BurnDrop、BathWater 三個本機補丁。本目錄只提供設定檔。
+[下載](#下載) · [檔案位置](#檔案位置) · [沙盒比較](#沙盒比較) · [百科](#百科) · [補丁](#補丁)
 
-| 遊戲內清單 | 排序檔 |
+## 下載
+
+[Steam 模組合集](https://steamcommunity.com/sharedfiles/filedetails?id=3867330415)　·　[兩份清單＋兩種沙盒＋三個補丁](docs/downloads/TWzzz3D-SP.zip)　·　[只下載預設](docs/downloads/Presets.zip)
+
+點 ZIP 後選 **Download raw file**。第三方模組由 Steam 下載。
+
+## 檔案位置
+
+下載包已排好資料夾，解壓後把裡面的資料夾放進 `%USERPROFILE%\Zomboid\`。
+
+| 內容 | 放置位置 |
 | --- | --- |
-| TWzzz3D-SP-190-含弓弩 | [190 項](orders/190/default.txt) |
-| TWzzz3D-SP-188-無弓弩 | [188 項](orders/188/default.txt) |
+| [模組清單](Lua/pz_modlist_settings.cfg) | `Zomboid\Lua\pz_modlist_settings.cfg` |
+| [兩個沙盒](Sandbox%20Presets) | `Zomboid\Sandbox Presets\` |
 
-1. 關閉遊戲，備份使用者目錄 Zomboid 下的 Lua/pz_modlist_settings.cfg 和 mods/default.txt。
-2. 將 [兩份清單](Lua/pz_modlist_settings.cfg) 的兩行加入同名檔案，使用 UTF-8。直接覆蓋會取代個人清單與收藏。
-3. 選一份排序檔放到 Zomboid/mods/default.txt。開啟遊戲後可在模組頁選清單。190 項含 Fletcher 和 FletcherViewpoint，188 項其餘順序相同。
-4. 將 [兩個沙盒檔](Sandbox%20Presets) 複製到 Zomboid/Sandbox Presets。開新沙盒世界時選滅絕或啟示錄。
+兩份清單可共存，已包含載入順序。**190** 含弓弩與視角支援，**188** 無弓弩。獨立排序檔另存於 [190](orders/190/default.txt) 和 [188](orders/188/default.txt)，一般使用不必替換 default.txt。
 
-既有存檔有獨立模組設定。已用弓弩的世界請勿直接移除 Fletcher。
+> [!WARNING]
+> 覆蓋同名檔案會取代原有內容，包含自訂模組清單與收藏。需要保留時請自行備份，或只將兩行清單加入原檔。
+
+## 沙盒比較
+
+兩款皆為一天 90 分鐘，關閉殭屍重生。兩份模組清單都能搭配。
+
+| | [滅絕 · 高密度生存](Sandbox%20Presets/滅絕SP-01高密度生存.cfg) | [啟示錄 · 自由探索](Sandbox%20Presets/啟示錄SP-02自由探索.cfg) |
+| --- | --- | --- |
+| 適合 | 搜刮、守據點、長期生存 | 熟悉模組、試車、建設 |
+| 殭屍密度 | 開局 1.8 倍，第 28 天達 2.4 倍 | 固定 0.15 倍 |
+| 水電 | 0～30 天內停水、停電 | 不會自然停水、停電 |
+| 開局 | 自行探索地圖，沒有新手包 | 全圖已知，附新手包 |
+| 物資 | 食物 0.4、彈藥 0.2、工具 0.4 | 食物 2、彈藥 3、工具 3 |
+| 車輛 | 一般生成，需自行處理車況 | 更多車、車況較好、開啟簡易用車 |
+| 房車 | 沿用模組預設 | DeadWorks 總生成率、Dale、Nomad 均設為 **1000** |
+
+房車設定以 100 為基準。自由探索的總倍率 ×10，再乘車款倍率 ×10，兩款在適用區域的生成權重為預設的 **100 倍**。實際出現機率仍受其他車款與地點影響。
+
+## 百科
+
+[離線網站 ZIP](docs/downloads/Guide.zip)　解壓後開啟 **index.html**，可查槍械、弓弩、水電、農業、地下室、監控與房車。
+
+## 補丁
+
+| 個別下載 | 功能 |
+| --- | --- |
+| [繁體中文](docs/downloads/TraditionalChinese.zip) | 補充模組選單、物品與配方翻譯 |
+| [BurnDrop](docs/downloads/BurnDrop.zip) | 修正桌面燒毀後物品浮空 |
+| [BathWater](docs/downloads/BathWater.zip) | 在 Viewpoint 顯示浴缸水位與清濁，測試版 |
+
+[回到下載](#下載)
+
