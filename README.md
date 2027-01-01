@@ -2,11 +2,11 @@
 
 Windows · Steam · 單人整合包　｜　核對版本 B42.23、Viewpoint 0.1.7.2、OldPoint 0.6.183
 
-[下載](#下載) · [安裝](#安裝) · [第一次開遊戲](#第一次開遊戲) · [按鍵](#按鍵) · [和朋友玩](#和朋友玩) · [沙盒比較](#沙盒比較) · [百科](#百科) · [補丁](#補丁)
+[下載](#下載) · [安裝](#安裝) · [畫面設定](#畫面設定) · [第一次開遊戲](#第一次開遊戲) · [按鍵](#按鍵) · [和朋友玩](#和朋友玩) · [沙盒比較](#沙盒比較) · [百科](#百科) · [補丁](#補丁)
 
 ## 下載
 
-**第一次安裝只要做下面兩件事。**
+**先下載遊戲模組和本機補丁。畫面設定可在安裝後另選。**
 
 1. 開啟 [Steam 模組合集](https://steamcommunity.com/sharedfiles/filedetails?id=3867330415)，按「訂閱全部」，等 Steam 下載完成。保留訂閱，之後靠 Steam 更新。
 2. **[第一次安裝下載這包 ↓](docs/downloads/TWzzz3D-SP.zip)**　點進去按 **Download raw file**（右上角向下箭頭），再右鍵 ZIP 選「解壓縮全部」。
@@ -45,13 +45,47 @@ Windows · Steam · 單人整合包　｜　核對版本 B42.23、Viewpoint 0.1.
 -agentlib:zbNative --
 ```
 
+## 畫面設定
+
+第一次安裝先完成上面的步驟。**以下只選一包**。Windows 桌面按右鍵 → 顯示設定 → 查看「顯示器解析度」，照建議值選。
+
+| 螢幕解析度 | 下載並解壓縮 | 雙擊執行 |
+| --- | --- | --- |
+| 1920 × 1080 | [1K 全螢幕](docs/downloads/TWzzz3D-1080p.zip) | `1-Apply-1080p.cmd` |
+| 2560 × 1440 | [2K 全螢幕](docs/downloads/TWzzz3D-1440p.zip) | `1-Apply-1440p.cmd` |
+
+1. 遊戲至少開到主選單一次，退出遊戲後再執行上表檔案。看到「畫面設定已套用」就完成了。
+2. **想把英文授權提示換成中文**，再執行同包的 `2-Chinese-Optional.cmd`。Steam 右鍵遊戲 → 管理 → 瀏覽本機檔案，在跳出的選檔視窗選該資料夾內的 `ProjectZomboid64.json`，核對後按「是」。遊戲語言選繁體中文。
+3. 從 Steam 重開。出現附加元件授權時，先看名稱和權限，再把滑鼠停在 **Accept（接受）** 上，等按鈕可按再點。**Esc 或 Cancel（取消）會拒絕**。漏按可從 Delete → 附加元件重新啟用。
+
+兩包使用相同的畫質和 100% 渲染比例，差別只有全螢幕解析度。會合併畫面、OldPoint 俯視與附加元件設定，保留個人按鍵、清單與授權。需要保留舊畫面設定時請自行備份 `options.ini` 和 `viewpoint-live.properties`。
+
+中文工具需已下載 ViewpointI18n，會在個人 Zomboid 資料夾建立獨立翻譯副本，經確認後在遊戲啟動檔加入翻譯路徑。已有自訂路徑會保留。遊戲更新後如提示又變成英文，可重新執行。
+
+### Delete 開啟後要選什麼？
+
+**著色器只選一個。** 畫面包偵測到已安裝的 **True Weathers & Lighting** 就沿用，沒裝就選 **Default（預設）**。目前合集未包含這套天氣著色器，不用另外找它才能玩。
+
+**圖形 → 模型包開啟**。在「附加元件」核對以下各組，檔案已帶入 18 項啟用順序。只允許認得且信任的元件。可見物資要排在 6336 模型包上面。
+
+| 功能 | 核對名稱 |
+| --- | --- |
+| 浴鹽水色與稻草人 | TWzzz3D Bath Salts and Scarecrow（浴鹽與稻草人）、TWzzz3D_BathWater（浴缸水面），兩個都開 |
+| 車內與鏡頭 | Vehicle Interiors（車內空間）、Hands-On Camera（鏡頭動作） |
+| 水電與農業 | Live Wire、Live Water、FE_RTS |
+| 物資與原木牆 | Visible Loot、Log Wall |
+| 室內外模型 | DGVCurtains、DGVWindows3D、WallVines3D、ViewpointLowpolyBushes、Railings3D、CeilingLights |
+| 基礎場景 | 6336 3D models、ViewpointRoofs、ViewpointFences |
+
+如果提示 **Has Lua: not checked by Viewpoint**，意思是這個元件含有 Viewpoint 沒有檢查的 Lua 腳本。**It asks for** 列出它要求的權限，**models** 是模型。沒有看到元件時先核對模組清單及本機補丁，再重新啟動。
+
 ## 第一次開遊戲
 
 1. **主選單 → 模組**，從清單選 **TWzzz3D-SP-188-含弓弩** 或 **TWzzz3D-SP-186-無弓弩**，套用後等遊戲重新載入。兩份可一起放，玩時選一份。
 2. 遇到 **ZombieBuddy** 授權，核對來源，只對信任的項目勾 **Allow**。**Trust author** 留空，勾 **Save decisions to disk**，按 **OK**。如有其他提示，出現時依序處理。
 3. 若 Viewpoint 顯示橘色 **SWITCH IT AND CLOSE THE GAME**，按下後遊戲會關閉。從 Steam 重開，依提示完成設定。
 4. **單人 → 自訂沙盒**，先選「啟示錄 SP」熟悉操作。想挑戰高密度殭屍選「滅絕 SP」。[查看差異](#沙盒比較)
-5. 進世界後按 **O** 看立體場景，再按 **Home** 試旋轉俯視。按 **Delete** 檢查附加元件，若要浴鹽水色與稻草人，核對並啟用 **TWzzz3D Bath Salts and Scarecrow**。依提示重開。
+5. 進世界後按 **O** 看立體場景，再按 **Home** 試旋轉俯視。按 **Delete** 檢查附加元件，若要浴鹽水色與稻草人，核對並啟用 **TWzzz3D 浴鹽與稻草人（TWzzz3D Bath Salts and Scarecrow）**。依提示重開。
 
 **缺少 3D 畫面？** 清單已排好順序，先看這四項有沒有下載和啟用。
 
@@ -110,7 +144,7 @@ Windows · Steam · 單人整合包　｜　核對版本 B42.23、Viewpoint 0.1.
 | TraditionalChinese.zip | 單獨更新繁中補譯 |
 | BurnDrop.zip | 單獨更新燒毀檯面物品落地修正 |
 | BathWater.zip | 單獨更新立體浴缸水面 |
-| Guide.zip | 離線首頁、全模組指引、兩本百科及上面五包。解壓開啟 index.html |
+| Guide.zip | 離線首頁、全模組指引、兩本百科及所有下載包。解壓開啟 index.html |
 
 
 </details>
