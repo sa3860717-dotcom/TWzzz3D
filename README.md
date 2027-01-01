@@ -17,7 +17,7 @@
 | [模組清單](Lua/pz_modlist_settings.cfg) | `Zomboid\Lua\pz_modlist_settings.cfg` |
 | [兩個沙盒](Sandbox%20Presets) | `Zomboid\Sandbox Presets\` |
 
-兩份清單可共存，已包含載入順序。**190** 含弓弩與視角支援，**188** 無弓弩。獨立排序檔另存於 [190](orders/190/default.txt) 和 [188](orders/188/default.txt)，一般使用不必替換 default.txt。
+兩份清單可共存，已包含載入順序。**188** 含弓弩與視角支援，**186** 無弓弩。獨立排序檔另存於 [188](orders/188/default.txt) 和 [186](orders/186/default.txt)，一般使用不必替換 default.txt。
 
 > [!WARNING]
 > 覆蓋同名檔案會取代原有內容，包含自訂模組清單與收藏。需要保留時請自行備份，或只將兩行清單加入原檔。
@@ -39,6 +39,16 @@
 房車設定以 100 為基準。自由探索的總倍率 ×10，再乘車款倍率 ×10，兩款在適用區域的生成權重為預設的 **100 倍**。實際出現機率仍受其他車款與地點影響。
 
 ## 百科
+
+| 檔名 | 內容 |
+| --- | --- |
+| TWzzz3D-SP.zip | 兩份清單、兩個沙盒、以下三個補丁。工坊模組仍需訂閱 |
+| Presets.zip | 只有兩份清單和兩個沙盒 |
+| TraditionalChinese.zip | 單獨更新繁中補譯 |
+| BurnDrop.zip | 單獨更新燒毀檯面物品落地修正 |
+| BathWater.zip | 單獨更新立體浴缸水面 |
+| Guide.zip | 離線首頁、全模組指引、兩本百科及上面五包。解壓開啟 index.html |
+
 
 [離線網站 ZIP](docs/downloads/Guide.zip)　解壓後開啟 **index.html**，可查槍械、弓弩、水電、農業、地下室、監控與房車。
 
